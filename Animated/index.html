@@ -1,0 +1,1695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<title>Apple Style Redmi Showcase</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- SF Pro (San Francisco alternative) -->
+<link href="https://fonts.cdnfonts.com/css/sf-pro-display" rel="stylesheet">
+
+<style>
+body{
+    font-family:'SF Pro Display', sans-serif;
+    background:#000;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+.buy-section {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+/* Button style (Apple-like) */
+.buy-section button {
+  background: #0071e3;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.buy-section button:hover {
+  background: #005bb5;
+}
+
+/* Paragraph style */
+.buy-section p {
+  color: white;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+
+.navbar{
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(12px);
+}
+
+.navbar a{
+    color:#fff !important;
+}
+
+/* FIX: Make toggler icon visible */
+.navbar-toggler{
+    border: none;
+    outline: none;
+}
+
+.navbar-toggler-icon{
+    filter: invert(1); /* makes icon white */
+}
+
+/* Mobile spacing fix */
+@media(max-width:991px){
+    .navbar-collapse{
+        background: rgba(0,0,0,0.95);
+        padding: 15px;
+        margin-top: 10px;
+        border-radius: 10px;
+    }
+
+    .navbar-nav{
+        gap: 10px;
+    }
+
+    .nav-link{
+        font-size: 16px;
+    }
+}
+
+/* Logo Fix */
+.logo{
+    height: 28px;
+    display: block;
+}
+
+/* Responsive Logo */
+@media(max-width: 576px){
+    .logo{
+        height: 24px;
+    }
+}
+
+
+
+.section{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.section.light{
+    background:#f5f5f7;
+    color:#000;
+}
+
+.section h2{
+    font-size:clamp(28px,4vw,48px);
+    font-weight:600;
+}
+
+.section p{
+    max-width:600px;
+    margin:auto;
+    color:#86868b;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding-top:80px;
+}
+
+.hero h1{
+    font-size:clamp(32px,5vw,64px);
+    font-weight:600;
+}
+.hero p{
+    font-size:clamp(16px,2vw,22px);
+    color:#ccc;
+}
+
+.phone-img{
+    max-width:1000px;
+    width:100%;
+    animation:fadeUp 1.2s ease;
+}
+
+.phone-img img{
+    width:100%;
+}
+
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(80px);} 
+    to{opacity:1;transform:translateY(0);} 
+}
+
+
+/*Section One*/
+
+.section1 {
+  padding: 100px 5%;
+}
+
+.section1 h1 {
+  font-size: 3.2rem;
+  margin-bottom: 50px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* ❌ REMOVED BIG CONTAINER BACKGROUND */
+.slider {
+  overflow: hidden;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* SLIDES */
+.slides {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 0 10px;
+}
+
+.slides::-webkit-scrollbar {
+  display: none;
+}
+
+/* ✅ EACH CARD HAS ITS OWN BACKGROUND */
+.slide {
+  flex: 0 0 75%;
+  height: 620px;
+  border-radius: 32px;
+  overflow: hidden;
+  position: relative;
+  scroll-snap-align: start;
+  background: #111;
+}
+
+/* IMAGE */
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* TEXT */
+.text-overlay {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  max-width: 340px;
+}
+
+.text-overlay h2 {
+  font-size: 2.35rem;
+  margin-bottom: 12px;
+  font-weight: 900;
+  letter-spacing: -0.8px;
+  line-height: 1.1;
+}
+
+.text-overlay p {
+  color: #ffffff;
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+
+
+/* DESKTOP */
+@media (min-width: 1200px) {
+  .slide {
+    flex: 0 0 40%;
+    height: 680px;
+  }
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .slide {
+    flex: 0 0 70%;
+    height: 580px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .section1 {
+    padding: 60px 20px;
+  }
+
+  .section1 h1 {
+    font-size: 2.2rem;
+  }
+
+  .slides {
+    gap: 20px;
+  }
+
+  .slide {
+    flex: 0 0 90%;
+    height: 500px;
+    border-radius: 24px;
+  }
+
+  .text-overlay {
+    top: 20px;
+    left: 20px;
+    max-width: 260px;
+  }
+
+  .text-overlay h2 {
+    font-size: 1.8rem;
+  }
+
+  .text-overlay p {
+    font-size: 1rem;
+  }
+}
+
+
+
+
+
+
+/* ================= SECTION 2 ================= */
+
+
+section{
+  padding:90px 8%;
+}
+
+.section2 .container{
+  max-width:1200px;
+  margin:auto;
+  text-align:center;
+}
+
+.text h2{ color:red; }
+
+.text h1{
+  font-size:clamp(28px,5vw,64px);
+}
+
+.text h1 span{
+  white-space:nowrap;
+}
+
+@media(max-width:600px){
+  .text h1 span{ white-space:normal; }
+}
+
+.text p{
+  color:#aaa;
+  max-width:700px;
+  margin:auto;
+}
+
+.image{
+  margin-top:40px;
+}
+
+.image img{
+  width:100%;
+  max-width:900px;
+}
+
+/* ================= SECTION 3 (APPLE STYLE) ================= */
+/* ================= SECTION 3 (FIXED RESPONSIVE) ================= */
+
+/* SECTION */
+.section3 {
+  height: 200vh;
+}
+
+/* STICKY CONTAINER */
+.section3 .container {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 80px 8%;
+}
+
+/* LEFT */
+.left {
+  max-width: 420px;
+}
+
+.left h1 {
+  font-size: 48px;
+  margin-bottom: 30px;
+  white-space: nowrap;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.buttons button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255,255,255,0.06);
+  color: #aaa;
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.buttons button:hover {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+}
+
+.buttons button.active {
+  background: rgba(255,0,0,0.15);
+  color: #fff;
+}
+
+.buttons button.active .icon {
+  background: red;
+  color: black;
+  border: none;
+}
+
+/* RIGHT */
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* IMAGE BOX */
+.image-box {
+  width: 100%;
+  max-width: 520px;
+  perspective: 1200px;
+}
+
+/* IMAGE */
+.image-box img {
+  width: 100%;
+  object-fit: contain;
+
+  /* 🔥 Removed glow/gradient */
+  filter: none;
+
+  transition:
+    transform 0.8s cubic-bezier(.22,1,.36,1),
+    opacity 0.5s ease;
+}
+
+/* ANIMATION */
+.image-enter {
+  opacity: 0;
+  transform: scale(0.9) translateY(40px);
+}
+
+.image-active {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width:1000px){
+  .section3 .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .left h1 {
+    font-size: 30px;
+    white-space: normal;
+  }
+
+  .image-box {
+    max-width: 320px;
+    margin-top: 20px;
+  }
+}
+
+@media(max-width:500px){
+  .left h1 {
+    font-size: 24px;
+  }
+}
+
+
+/* ================= SECTION 4 ================= */
+
+
+
+.section4{
+  min-height:100vh;
+  padding:100px 8%;
+  overflow-x:hidden;
+
+}
+
+/* TOP TEXT */
+.top-text{
+  text-align:center;
+  margin-bottom:80px;
+}
+
+.top-text span{
+  color:red;
+  font-size:14px;
+}
+
+.top-text h1{
+  font-size:clamp(28px,5vw,72px);
+  line-height:1.2;
+}
+
+/* CONTENT */
+.content{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:60px;
+}
+
+/* PHONE */
+.phone{
+  flex:1.2;
+  display:flex;
+  justify-content:center;
+  position:relative;
+}
+
+.phone img{
+  width:100%;
+  max-width:600px;
+  height:auto;
+  transition:0.6s;
+}
+
+.phone::before{
+  content:"";
+  position:absolute;
+  width:80%;
+  height:80%;
+  filter:blur(100px);
+  z-index:-1;
+}
+
+.phone:hover img{
+  transform:scale(1.05) rotateX(4deg) rotateY(-4deg);
+}
+
+/* SPECS */
+.specs{
+  flex:1;
+}
+
+.spec{
+  margin-bottom:40px;
+}
+
+.spec small{
+  color:#aaa;
+  font-size:14px;
+}
+
+.spec h2{
+  color:red;
+  font-size:clamp(32px,6vw,64px);
+}
+
+.spec p{
+  color:#ccc;
+  font-size:16px;
+}
+
+/* FADE */
+.fade{
+  opacity:0;
+  transform:translateY(60px);
+  transition:1s;
+}
+
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* ================= TABLET ================= */
+@media(max-width:1000px){
+  .content{
+    flex-direction:column;
+    text-align:center;
+    gap:40px;
+  }
+
+  .phone img{
+    max-width:450px;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:600px){
+  section{
+    padding:70px 5%;
+  }
+
+  .top-text{
+    margin-bottom:50px;
+  }
+
+  .phone img{
+    max-width:320px;
+  }
+
+  .spec{
+    margin-bottom:30px;
+  }
+
+  .spec h2{
+    font-size:36px;
+  }
+
+  .spec p{
+    font-size:14px;
+  }
+}
+/*Section 5*/
+
+/* ================= SECTION 5 (FINAL PERFECT ALIGNMENT) ================= */
+
+.section5 .container1{
+  max-width:1000px; /* 🔥 same width as image */
+  margin:auto;
+  padding:80px 20px;
+  text-align:center;
+}
+
+/* TEXT */
+.section5 .top-text {
+  font-size: clamp(16px, 2vw, 20px);
+  line-height: 1.7;
+  margin-bottom: 40px;
+  opacity: 0.85;
+}
+
+/* IMAGE */
+.section5 .image-box{
+  width:100%;
+  max-width:1000px;
+  margin:0 auto 50px;
+  border-radius:24px;
+  overflow:hidden;
+}
+
+.section5 .image-box img{
+  width:100%;
+  height:auto;
+  display:block;
+  transition:transform 0.5s ease;
+}
+
+/* SPECS (FIXED WIDTH MATCH) */
+.section5 .camera-specs {
+  width:100%;
+  max-width:1000px; /* 🔥 match image width */
+  margin:40px auto 0;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:20px;
+
+  color:#aaa;
+}
+
+.section5 .camera-spec {
+  flex:1;
+  min-width:180px;
+  text-align:center;
+}
+
+.section5 .camera-spec h2 {
+  font-size: clamp(22px, 3vw, 30px);
+  color:#fff;
+  margin-bottom:6px;
+}
+
+.section5 .camera-spec p {
+  font-size:14px;
+  opacity:0.8;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* TABLET */
+@media (max-width: 900px){
+
+  .section5 .container1{
+    padding:60px 20px;
+  }
+
+  .section5 .image-box{
+    max-width:90%;
+  }
+
+  .section5 .camera-specs{
+    max-width:90%;
+    justify-content:center;
+  }
+
+  .section5 .camera-spec{
+    flex:45%;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px){
+
+  .section5 .container1{
+    padding:50px 15px;
+  }
+
+  .section5 .image-box{
+    max-width:100%;
+    border-radius:18px;
+  }
+
+  .section5 .camera-specs{
+    flex-direction:column;
+    gap:25px;
+  }
+
+  .section5 .camera-spec{
+    flex:100%;
+  }
+
+  .section5 .camera-spec h2{
+    font-size:22px;
+  }
+
+  .section5 .camera-spec p{
+    font-size:13px;
+  }
+}
+
+
+
+/* Section 6 */
+.section6{text-align:center;padding:80px 20px 40px}
+.section6 h1{font-size:40px;font-weight:600;line-height:1.4;max-width:900px;margin:auto}
+
+/* Image */
+.camera-hero{width:100%;margin-top:40px}
+.camera-hero img{width:100%;height:auto;display:block}
+
+/* Cards (FIXED) */
+.cards1{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  padding:60px 20px;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* Card */
+.camera-card{
+  background:transparent;
+  border-radius:20px;
+  padding:30px;
+  text-align:left;
+  border:1px solid rgba(255,255,255,0.08);
+  transition:all 0.25s ease;
+}
+
+.camera-card:hover{
+  border-color:rgba(255,255,255,0.2);
+  transform:translateY(-3px);
+}
+
+/* Heading */
+.camera-card h2{
+  font-size:22px;
+  margin-bottom:10px;
+  display:inline-block;
+}
+
+.camera-card h2::after{
+  content:"";
+  display:block;
+  width:100%;
+  height:1.5px;
+  background:rgba(255,255,255,0.85);
+  margin-top:8px;
+}
+
+/* Text */
+.camera-card p{
+  font-size:15px;
+  line-height:2;
+  opacity:0.7;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media(max-width:900px){
+  .section6 h1{font-size:28px}
+
+  .cards1{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .camera-card{
+    padding:25px;
+  }
+}
+
+/* Mobile */
+@media(max-width:500px){
+  .section6{padding:60px 15px 30px}
+  .section6 h1{font-size:22px}
+
+  .cards1{
+    grid-template-columns:1fr;
+  }
+
+  .camera-card h2{font-size:18px}
+  .camera-card p{font-size:14px}
+}
+
+
+/* SECTION 7*/
+.section7 {
+  max-width: 1400px;
+  margin: auto;
+  padding: 100px 20px;
+}
+
+/* TITLE */
+.title {
+  font-size: clamp(30px, 4.5vw, 48px); /* slightly bigger */
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+/* IMAGE ROW */
+.image-row {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* CARD */
+.card1 {
+  flex: 1;
+}
+
+/* IMAGE */
+.image-box1 {
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.image-box1 img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transform: scale(1.05); /* slightly larger */
+  transition: transform 0.5s ease;
+}
+
+.image-box1:hover img {
+  transform: scale(1.08);
+}
+
+/* PARAGRAPH */
+.desc {
+  margin-top: 22px;
+  font-size: clamp(16px, 1.8vw, 20px); /* bigger text */
+  line-height: 1.7;
+  color: #d2d2d7;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .image-row {
+    gap: 25px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+  .section7 {
+    padding: 60px 16px;
+  }
+
+  .title {
+    font-size: 26px;
+    margin-bottom: 40px;
+  }
+
+  .image-row {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .desc {
+    font-size: 15px;
+  }
+}
+ 
+
+
+/*Section 8*/
+
+.section8{
+  padding:80px 6%;
+}
+
+/* CONTAINER */
+.section8 .container8{
+  max-width:1200px;
+  margin:auto;
+  text-align:center;
+}
+
+/* TEXT */
+.text8 h1{
+  font-size:clamp(26px,5vw,64px);
+  margin-bottom:16px;
+}
+
+.text8 p{
+  color:#aaa;
+  max-width:700px;
+  margin:auto;
+  line-height:1.6;
+  font-size:clamp(14px,2vw,18px);
+}
+
+/* VIDEO */
+.image8{
+  margin-top:40px;
+  display:flex;
+  justify-content:center;
+}
+
+.image8 video{
+  width:100%;
+  max-width:650px;
+  height:auto;
+  border-radius:16px;
+
+  /* blend effect */
+  mix-blend-mode:screen;
+  filter: brightness(0.7) contrast(1.2);
+
+  /* soft fade edges */
+  box-shadow: 0 0 80px rgba(0,0,0,0.9) inset;
+}
+
+/* TABLET */
+@media(max-width:992px){
+  .section8{
+    padding:70px 5%;
+  }
+
+  .image8 video{
+    max-width:550px;
+  }
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .section8{
+    padding:60px 20px;
+  }
+
+  .text8 h1{
+    font-size:28px;
+  }
+
+  .text8 p{
+    font-size:14px;
+  }
+
+  .image8 video{
+    max-width:100%;
+  }
+}
+
+/* SMALL MOBILE */
+@media(max-width:480px){
+  .text8 h1{
+    font-size:24px;
+  }
+
+  .text8 p{
+    font-size:13px;
+  }
+
+  .image8{
+    margin-top:30px;
+  }
+}
+
+
+
+/* Section9*/
+
+
+/* SECTION 9 */
+.section9{
+  padding:100px 8% 50px; /* ⬅ reduced bottom space */
+}
+
+.section9 .container9{
+  max-width:1200px;
+  margin:auto;
+  text-align:center;
+}
+
+.text9 h2{ color:red; }
+
+.text9 h1{
+  font-size:clamp(28px,5vw,64px);
+}
+
+/* ❌ FIXED TYPO (was tex9t) */
+@media(max-width:600px){
+  .text9 h1 { white-space:normal; }
+}
+
+.text9 p{
+  color:#aaa;
+  max-width:700px;
+  margin:auto;
+}
+
+.image9{
+  margin-top:40px;
+}
+
+.image9 img{
+  width:100%;
+  max-width:900px;
+}
+
+
+/* ================= SECTION 10 ================= */
+
+.section10{
+  padding:100px 8%;
+}
+
+.section10 .container10{
+  max-width:1200px;
+  margin:auto;
+  text-align:center;
+}
+
+.text10 h2{ 
+  color:red; 
+}
+
+.text10 h1{
+  font-size:clamp(28px,5vw,64px);
+}
+
+/* PARAGRAPH */
+.text10t p{
+  color:#aaa;
+  max-width:700px;
+  margin:20px auto 0;
+  line-height:1.6;
+  font-size:clamp(14px,1.5vw,18px);
+}
+
+/* IMAGE */
+.image10{
+  margin-top:40px;
+  overflow:hidden;
+  border-radius:16px;
+  position:relative;
+}
+
+/* ✨ IMAGE */
+.image10 img{
+  width:100%;
+  max-width:900px;
+  height:auto;
+  display:block;
+  margin:auto;
+
+  transition:transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* ✅ HOVER */
+.image10 img:hover{
+  transform:scale(1.03);
+  box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* 🔥 SMOOTH BOTTOM BLEND */
+.image10::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:100%;
+  height:120px;
+
+  background:linear-gradient(
+    to bottom,
+    rgba(0,0,0,0) 0%,
+    rgba(0,0,0,0.4) 40%,
+    rgba(0,0,0,0.8) 70%,
+    #000 100%
+  );
+
+  pointer-events:none;
+}
+
+/* MOBILE FIX */
+@media(max-width:600px){
+  .text10 h1 { 
+    white-space:normal; 
+  }
+
+  .section10{
+    padding:70px 6%;
+  }
+
+  .image10{
+    margin-top:50px;
+  }
+}
+
+
+
+/*Footer*/
+
+footer{
+    color:#888;
+}
+
+@media(max-width:768px){
+    .section{padding:60px 15px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+
+    <!-- Fixed Xiaomi Logo -->
+    <a class="navbar-brand" href="index.html">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Xiaomi_logo.svg"alt="Xiaomi Logo"class="logo" style="border-radius: 10px;">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="nav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="store.html">Store</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Phones</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Tablets</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">TV & Smart Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Discover</a></li>
+        <li class="nav-item"><a class="nav-link" href="support.html">Support</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- Section  -->
+<section class="hero">
+  <p></p>
+
+  <div class="phone-img">
+    <img src="Redmi Note 14 Pro.png" alt="Redmi Phone">
+  </div>
+
+  <div class="buy-section">
+    <button type="button">Buy Now</button>
+    <p>From ₹16,499</p>
+  </div>
+</section>
+
+
+
+<!--  Section 1 -->
+<section class="section1">
+  <h1>Get the highlights.</h1>
+
+  <div class="slider">
+    <div class="slides" id="slides">
+
+      <div class="slide">
+        <img src="redmi02.webp" alt="AI Feature">
+        <div class="text-overlay">
+          <h2>SuperPowered<br>by AI</h2>
+          <p>Powered by Xiaomi HyperOS</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="redmi01.webp" alt="Design">
+        <div class="text-overlay">
+          <h2>Super Design</h2>
+          <p>Premium look and feel</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="redmi03.webp" alt="Camera">
+        <div class="text-overlay">
+          <h2>Sony LYT-600</h2>
+          <p>OIS powered triple camera</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="redmi04.webp" alt="Display">
+        <div class="text-overlay">
+          <h2>120Hz AMOLED</h2>
+          <p>2100 nits peak brightness</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="redmi05.webp" alt="Protection">
+        <div class="text-overlay">
+          <h2>IP64 Protection</h2>
+          <p>Corning Gorilla Glass 5</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="redmi07.png" alt="Speakers">
+        <div class="text-overlay">
+          <h2>Dual Stereo Speakers</h2>
+          <p>+300% louder volume</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+const slides = document.getElementById("slides");
+
+const scrollStep = 300; // distance per move
+const delay = 1500; // 1 second (faster)
+
+function autoScroll() {
+  if (slides.scrollLeft + slides.clientWidth >= slides.scrollWidth - 5) {
+    // reset smoothly
+    slides.scrollTo({ left: 0, behavior: "smooth" });
+  } else {
+    slides.scrollBy({ left: scrollStep, behavior: "smooth" });
+  }
+}
+
+// start auto scroll immediately
+let sliderInterval = setInterval(autoScroll, delay);
+
+// pause on hover
+slides.addEventListener("mouseenter", () => clearInterval(sliderInterval));
+slides.addEventListener("mouseleave", () => {
+  sliderInterval = setInterval(autoScroll, delay);
+});
+</script>
+
+
+<!--section 2-->
+
+<section class="section2">
+  <div class="container">
+
+    <div class="text">
+      <h2>Design</h2>
+      <h1>
+        Unibody enclosure.<br>
+        <span>Makes a strong case for itself.</span>
+      </h1>
+
+      <p>
+       The Redmi Note comes with long lasting 5110mAh battery, supported by 45W fast charging, keeping you powered throughout the day without interruptions. Whether you’re browsing, streaming, or gaming, enjoy your device from morning to night, free from battery worries
+      </p>
+    </div>
+
+    <div class="image">
+      <img src="redmi08.webp">
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<section class="section3">
+
+<div class="container">
+
+  <!-- LEFT -->
+  <div class="left">
+    <h1>Take a closer look.</h1>
+
+    <div class="buttons">
+      <button class="active" data-index="0"><span class="icon">●</span> Colours</button>
+      <button data-index="1"><span class="icon">+</span> Aluminium unibody</button>
+      <button data-index="2"><span class="icon">+</span> Vapour chamber</button>
+      <button data-index="3"><span class="icon">+</span> Ceramic Shield</button>
+      <button data-index="4"><span class="icon">+</span> Immersive Pro Display</button>
+      <button data-index="5"><span class="icon">+</span> Camera Control</button>
+      <button data-index="6"><span class="icon">+</span> Action Button</button>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+    <div class="image-box" id="imageBox">
+      <img id="productImage" src="img/redmi.png" class="image-active">
+    </div>
+  </div>
+
+</div>
+</section>
+
+<script>
+
+const buttons = document.querySelectorAll(".buttons button");
+const image = document.getElementById("productImage");
+const imageBox = document.getElementById("imageBox");
+
+/* ✅ FIXED IMAGE PATHS */
+const images = [
+  "img/phone.png",
+  "img/unibody.jpeg",
+  "img/redmi_button.jpg",
+  "img/remi_ceramic.jpg",
+  "img/redmi_display.png",
+  "img/reedmi_camera_control.png",
+  "img/button.jpeg"
+];
+
+let currentIndex = 0;
+let isAnimating = false;
+
+/* UPDATE */
+function updateUI(index) {
+  if (isAnimating || index === currentIndex || !images[index]) return;
+
+  isAnimating = true;
+
+  buttons.forEach(b => b.classList.remove("active"));
+  buttons[index].classList.add("active");
+
+  image.classList.remove("image-active");
+  image.classList.add("image-enter");
+
+  setTimeout(() => {
+
+    image.src = images[index];
+
+    /* fallback if image missing */
+    image.onerror = () => {
+      image.src = images[0];
+    };
+
+    requestAnimationFrame(() => {
+      image.classList.remove("image-enter");
+      image.classList.add("image-active");
+    });
+
+    currentIndex = index;
+    isAnimating = false;
+
+  }, 300);
+}
+
+/* CLICK */
+buttons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    updateUI(Number(btn.dataset.index));
+  });
+});
+
+/* ✅ FIXED SCROLL TARGET */
+window.addEventListener("scroll", () => {
+  const section = document.querySelector(".section3");
+
+  const rect = section.getBoundingClientRect();
+
+  const progress = Math.min(1, Math.max(0,
+    Math.abs(rect.top) / (section.offsetHeight - window.innerHeight)
+  ));
+
+  const index = Math.floor(progress * images.length);
+  updateUI(index);
+});
+
+/* PARALLAX */
+imageBox.addEventListener("mousemove", (e) => {
+  const rect = imageBox.getBoundingClientRect();
+
+  const x = (e.clientX - rect.left) / rect.width - 0.5;
+  const y = (e.clientY - rect.top) / rect.height - 0.5;
+
+  image.style.transform = `
+    rotateX(${ -y * 10 }deg)
+    rotateY(${ x * 10 }deg)
+    scale(1.04)
+  `;
+});
+
+/* RESET */
+imageBox.addEventListener("mouseleave", () => {
+  image.style.transform = "rotateX(0) rotateY(0) scale(1)";
+});
+
+</script>
+
+
+
+
+
+
+<!--section 4-->
+
+<section class="section4">
+  
+  <div class="top-text fade">
+    <span>Cameras</span>
+    <h1>A big zoom forward.</h1>
+  </div>
+
+  <div class="content">
+    
+    <div class="phone fade">
+      <img src="redmi_camera_converted.png" alt="Camera">
+    </div>
+
+    <div class="specs fade">
+      
+      <div class="spec">
+        <small>Up to</small>
+        <h2>2x and 4x</h2>
+        <p>optical-grade zoom</p>
+      </div>
+
+      <div class="spec">
+        <small>All</small>
+        <h2>8MP</h2>
+        <p>rear cameras</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<script>
+// FADE ANIMATION ON SCROLL
+const fades = document.querySelectorAll('.fade');
+
+function reveal(){
+  const trigger = window.innerHeight * 0.85;
+
+  fades.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if(top < trigger){
+      el.classList.add('show');
+    }
+  });
+}
+
+window.addEventListener('scroll', reveal);
+window.addEventListener('load', reveal);
+</script>
+
+
+
+
+
+
+<!--Section 5-->
+
+
+
+
+<!-- ================= SECTION 5 ================= -->
+<section class="section5">
+
+  <div class="container1">
+
+    <p class="top-text">
+      The SuperCamera on the SuperNote is powered by Sony LYT-600.
+      The 50MP 1/1.96'' sensor with a large aperture takes in more light,
+      ensuring perfect shots with crystal clear details
+    </p>
+
+    <div class="image-box">
+      <img src="download.webp" alt="Camera">
+    </div>
+
+    <div class="camera-specs">
+      <div class="camera-spec">
+        <h2>50MP</h2>
+        <p>High Resolution</p>
+      </div>
+
+      <div class="camera-spec">
+        <h2>1/1.96"</h2>
+        <p>Sensor</p>
+      </div>
+
+      <div class="camera-spec">
+        <h2>f/1.5</h2>
+        <p>Large Aperture</p>
+      </div>
+
+      <div class="camera-spec">
+        <h2>1.6µm</h2>
+        <p>4-in-1 Pixel</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!--Section 6-->
+
+<section class="section6">
+
+  <h1>
+    Super-high-resolution 12.5MP photos by default.
+  </h1>
+
+  <div class="camera-hero">
+    <img src="cam_system.jpg" alt="Camera Image">
+  </div>
+
+</section>
+
+<div class="cards1">
+
+  <div class="camera-card">
+    <h2>200MP Main camera</h2>
+    <p>26mm focal length</p>
+    <p>ƒ/1.5 or ƒ/1.96 aperture</p>
+    <p>2.44 μm super-pixel</p>
+  </div>
+
+  <div class="camera-card">
+    <h2>Ultra Wide camera</h2>
+    <p>~16mm equivalent</p>
+    <p>ƒ/2.2 aperture</p>
+    <p>1.22 μm individual</p>
+  </div>
+
+  <div class="camera-card">
+    <h2>Macro camera</h2>
+    <p>~25mm equivalent</p>
+    <p>ƒ/2.4 aperture</p>
+    <p>1.75 μm individual</p>
+  </div>
+
+</div>
+
+
+<section class="section7">
+
+  <h3 class="title">Pro results down the pixel.</h3>
+
+  <div class="image-row">
+
+    <!-- LEFT IMAGE -->
+    <div class="card1">
+      <div class="image-box1">
+        <img src="download.webp" alt="Camera 1">
+      </div>
+      <p class="desc">
+        The SuperCamera on the SuperNote is powered by Sony LYT-600.
+        It captures stunning detail with enhanced clarity even in low light.
+      </p>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="card1">
+      <div class="image-box1">
+        <img src="download1.webp" alt="Camera 2">
+      </div>
+      <p class="desc">
+        With advanced OIS stabilization, every shot remains sharp and smooth,
+        delivering professional-grade photography in every condition.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+   <!--Section 8-->
+
+
+
+<section class="section8">
+  <div class="container8">
+
+    <div class="text8">
+      <h1>200MP Pro-grade AI camera.</h1>
+
+      <p>
+        The 20MP smart front camera is designed to include everyone in your shots. 
+        It features a front wide-angle smart switch that automatically adjusts between 
+        0.8x and 1x views as more people join the frame.
+      </p>
+    </div>
+
+    <div class="image8">
+      <video src="albums.mp4" autoplay muted loop playsinline></video>
+    </div>
+
+  </div>
+</section>
+
+<!--Section9-->
+
+
+    <section class="section9">
+  <div class="container9">
+
+    <div class="text9">
+      <h2>Performance</h2>
+      <h1> New standards in power.      </h1>
+
+      <p>
+       The Redmi Note 14 is powered by high-performance octa-core processor featuring a 2.5GHz primary
+       core. Combined with optimized multi-performance scheduling, you'll experience significant improvements in usage across apps
+      </p>
+    </div>
+
+    <div class="image9">
+      <img src="processor.webp">
+    </div>
+
+  </div>
+</section>
+
+
+
+<!--Section10-->
+
+
+    <section class="section10">
+  <div class="container10">
+
+    <div class="text10">
+      <h2>All in one family.</h2>
+      <h1>Xiaomi HyperOS</h1>
+    </div>
+
+    <div class="image10">
+      <img src="redmifem1.png" alt="HyperOS Image">
+    </div>
+
+    <div class="text10t">
+      <p>
+        The latest Redmi Note 14 Pro models come packed with advanced capabilities. Helpful Xiaomi AI features such as AI Erase Pro, AI Image Expansion, and AI Bokeh make your everyday easier. Fast, secure connections with Wi-Fi 6, Bluetooth 5.4, 5G connectivity and eSIM support.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<!-- Footer -->
+<footer class="text-center p-4">
+<p>© 2026 Redmi Note 14 Pro. All rights reserved. Designed by Muskan Gupta</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

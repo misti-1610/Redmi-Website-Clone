@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xiaomi Store</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Font -->
+<link href="https://fonts.cdnfonts.com/css/sf-pro-display" rel="stylesheet">
+
+<style>
+body{
+    font-family:'SF Pro Display', sans-serif;
+    background:#000;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+.navbar{
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(12px);
+}
+.navbar a{ color:#fff !important; }
+
+.navbar-toggler{ border:none; }
+.navbar-toggler-icon{ filter:invert(1); }
+
+@media(max-width:991px){
+    .navbar-collapse{
+        background: rgba(0,0,0,0.95);
+        padding: 15px;
+        margin-top: 10px;
+        border-radius: 10px;
+    }
+}
+
+.logo{ height:28px; }
+@media(max-width:576px){
+    .logo{ height:24px; }
+}
+
+/* HERO */
+.hero-carousel{
+    margin-top:70px;
+}
+
+/* FIXED RESPONSIVE HEIGHT */
+.carousel-item{
+    height:calc(100vh - 70px);
+    min-height:480px;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    position:relative;
+}
+
+/* OVERLAY */
+.carousel-item::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0, 0, 0, 0.067);
+}
+
+
+
+.btn-light{
+    border-radius:30px;
+    padding:10px 24px;
+}
+
+/* TABLET */
+@media(max-width:991px){
+    .carousel-item{
+        height:calc(90vh - 70px);
+    }
+
+   
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .carousel-item{
+        height:auto;
+        padding:100px 0 60px;
+    }
+
+   
+}
+
+/*Categories*/
+ .cat-section { padding: 80px 0; }
+        .cat-card {
+            padding: 30px;
+            border-radius: 24px;
+            text-align: center;
+            transition: all 0.4s var(--ease);
+            border: 1px solid transparent;
+        }
+
+        .cat-card:hover {
+            background: var(--card-grey);
+            border-color: var(--glass-border);
+            transform: translateY(-5px);
+        }
+
+        .cat-card img { width: 60px; height: 60px; margin-bottom: 15px; }
+
+
+/*Product*/
+
+:root{
+    --card-grey:#111;
+    --glass-border:rgba(255,255,255,0.08);
+    --mi-orange:#ff6900;
+}
+
+/* CUSTOM CONTAINER (same feel as bootstrap container) */
+.wrap{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    padding:0 20px;
+}
+
+/* PRODUCT */
+.product-card {
+    background: var(--card-grey);
+    border: 1px solid var(--glass-border);
+    border-radius: 34px;
+    padding: 40px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: 0.4s ease;
+}
+
+.product-card:hover {
+    border-color: rgba(255, 105, 0, 0.5);
+    transform: translateY(-10px);
+}
+
+.product-card img{
+    max-height:260px;
+    object-fit:contain;
+}
+
+/* BADGE */
+.badge-new {
+    background: var(--mi-orange);
+    font-size: 11px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+}
+
+/* BUTTON */
+.btn-mi{
+    background: var(--mi-orange);
+    color:#fff;
+    padding:10px 22px;
+    border-radius:30px;
+    text-decoration:none;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.btn-mi:hover{
+    background:#ff8533;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .product-card{
+        padding:25px;
+    }
+
+    .product-card img{
+        max-height:200px;
+    }
+}
+
+
+/*Ecosystem*/
+
+
+
+        /* --- Ecosystem Horizontal Section --- */
+        .eco-container {
+            display: flex;
+            gap: 25px;
+            overflow-x: auto;
+            padding: 40px 0;
+            scrollbar-width: none; /* Firefox */
+        }
+        .eco-container::-webkit-scrollbar { display: none; }
+
+        .eco-card {
+            min-width: 350px;
+            height: 450px;
+            border-radius: 30px;
+            background: var(--card-grey);
+            border: 1px solid var(--glass-border);
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            transition: all 0.5s var(--ease);
+            cursor: pointer;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .eco-card:hover {
+            min-width: 400px;
+            border-color: var(--mi-orange);
+        }
+
+
+
+      /* --- Footer --- */
+        footer {
+            border-top: 1px solid var(--glass-border);
+            padding: 100px 0 50px;
+            color: var(--text-muted);
+        }
+
+        /* Responsive Mobile Fixes */
+        @media (max-width: 768px) {
+            .hero-content { padding-left: 20px; padding-right: 20px; text-align: center; }
+            .btn-outline-mi { margin-left: 0; margin-top: 15px; display: block; }
+            .eco-card { min-width: 280px; }
+        }
+
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+
+    <a class="navbar-brand" href="index.html">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Xiaomi_logo.svg" class="logo" style="border-radius:10px;">
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="nav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="store.html">Store</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Phones</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Tablets</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">TV & Smart Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Discover</a></li>
+        <li class="nav-item"><a class="nav-link" href="support.html">Support</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- CAROUSEL -->
+<section class="hero-carousel">
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+
+<div class="carousel-inner">
+
+<div class="carousel-item active" style="background-image:url('store/14.webp');">
+    
+</div>
+
+<div class="carousel-item" style="background-image:url('store/14.webp');">
+ 
+</div>
+
+
+
+</div>
+
+<button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+</section>
+
+
+ <div class="container cat-section" data-aos="fade-up">
+        <div class="row g-4 justify-content-center">
+            <div class="col-4 col-md-2">
+                <div class="cat-card">
+                    <img src="store/store1.webp" alt="Phones">
+                    <p class="small mb-0">Phones</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2">
+                <div class="cat-card">
+                    <img src="store/store2.webp" alt="TV">
+                    <p class="small mb-0">Tablets</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2">
+                <div class="cat-card">
+                    <img src="store/store3.webp" alt="Laptops">
+                    <p class="small mb-0">Buds & Speakers</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2">
+                <div class="cat-card">
+                    <img src="store/store4.webp" alt="Watch">
+                    <p class="small mb-0">Smart Watch</p>
+                </div>
+            </div>
+                <div class="col-4 col-md-2">
+                <div class="cat-card">
+                    <img src="store/store5.webp" alt="Laptops">
+                    <p class="small mb-0">Smart Home</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2">
+                <div class="cat-card">
+                    <img src="store/store8.webp" alt="Watch">
+                    <p class="small mb-0">Phone Accessories</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<section class="wrap py-5">
+    <h2 class="display-5 fw-bold mb-5">The Latest.</h2>
+
+    <div class="row g-4">
+        
+        <div class="col-md-6">
+            <div class="product-card position-relative">
+                <span class="badge-new">New Release</span>
+
+                <h2 class="mt-5">Redmi Note 14 Pro</h2>
+                <p class="text-white-50">200MP Camera • AMOLED • Turbo Charge</p>
+
+                <img src="store/phone_fixed.png" class="img-fluid my-4">
+
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="fs-4 fw-bold">₹23,999</span>
+                    <a href="#" class="btn-mi">Buy</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="product-card position-relative">
+
+                <h2 class="mt-5">Redmi Buds 5</h2>
+                <p class="text-white-50">46dB ANC • 12.4mm Driver • 40hr Battery</p>
+
+                <img src="store/buds_fixed.png" class="img-fluid my-4">
+
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="fs-4 fw-bold">₹2,999</span>
+                    <a href="#" class="btn-mi">Buy</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!--Ecosystem-->
+
+ <section class="py-5 overflow-hidden">
+        <div class="container">
+            <h2 class="display-5 fw-bold mb-2" data-aos="fade-right">Ecosystem.</h2>
+            <p class="text-white mb-5" data-aos="fade-right" data-aos-delay="100">One connection. Infinite possibilities.</p>
+            
+            <div class="eco-container">
+                <div class="eco-card" style="background-image: linear-gradient(transparent, #000), url('store/Gemini_Generated_Image_h700azh700azh700.png');">
+                    <h3>Smart Home</h3>
+                    <p class="text-white small">Control your world from your wrist.</p>                </div>
+                <div class="eco-card" style="background-image: linear-gradient(transparent, #000), url('store/Gemini_Generated_Image_daaegidaaegidaae.png');">
+                    <h3>HyperOS</h3>
+                    <p class="text-white small">Human-centric intelligence.</p>
+                </div>
+                <div class="eco-card" style="background-image: linear-gradient(transparent, #000), url('store/Gemini_Generated_Image_dw9ie1dw9ie1dw9i.png');">
+                    <h3>Leica Optics</h3>
+                    <p class="text-white small">Professional photography in your pocket.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--Footer-->
+
+   <footer class="container">
+        <div class="row g-4">
+            <div class="col-md-3">
+                <h6 class="text-white mb-4">Support</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="nav-link p-0 mb-2">User Guide</a></li>
+                    <li><a href="#" class="nav-link p-0 mb-2">Warranty</a></li>
+                    <li><a href="#" class="nav-link p-0 mb-2">Email Us</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h6 class="text-white mb-4">About</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="nav-link p-0 mb-2">Xiaomi Group</a></li>
+                    <li><a href="#" class="nav-link p-0 mb-2">Leadership</a></li>
+                    <li><a href="#" class="nav-link p-0 mb-2">Integrity</a></li>
+                </ul>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <h2 class="text-white">Xiaomi.</h2>
+                <p class="small mt-3">Copyright © 2026 Xiaomi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+<!-- Footer -->
+<footer class="text-center p-4">
+<p>© 2026 Redmi Note 14 Pro. All rights reserved. Designed by Muskan Gupta</p>
+</footer>
+
+
+</body>
+</html>
